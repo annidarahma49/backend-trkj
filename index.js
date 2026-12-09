@@ -17,16 +17,16 @@ app.get('/api/profil', (req, res) => {
       "Menjalin kemitraan dengan industri"
     ],
     akreditasi: "Baik Sekali",
-    ketua_prodi: "Dr. Andi Pratama, M.Kom"
+    ketua_prodi: "Dr. Rafly Pratama, M.Kom"
   });
 });
 
 app.get('/api/dosen', (req, res) => {
   res.json([
-    { nama: "Dr. Andi Pratama, M.Kom", bidang: "Jaringan Komputer", email: "andi.pratama@kampus.ac.id" },
-    { nama: "Siti Nurhaliza, M.T.", bidang: "Keamanan Jaringan", email: "siti.nurhaliza@kampus.ac.id" },
+    { nama: "Dr.Rafly Pratama, M.Kom", bidang: "Jaringan Komputer", email: "rafly.pratama@kampus.ac.id" },
+    { nama: "Sani Safitri, M.T.", bidang: "Keamanan Jaringan", email: "sani.safitri@kampus.ac.id" },
     { nama: "Budi Santoso, M.Kom", bidang: "Pemrograman Web", email: "budi.santoso@kampus.ac.id" },
-    { nama: "Dewi Lestari, M.T.", bidang: "Basis Data", email: "dewi.lestari@kampus.ac.id" }
+    { nama: "Lusia Girek, M.T.", bidang: "Basis Data", email: "lusia.girek@kampus.ac.id" }
   ]);
 });
 
